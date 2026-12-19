@@ -327,5 +327,23 @@
   }
   window.addEventListener("resize", fit);
   fit();
+
+  // Press H to hide or show the instruments overlay, for clean
+  // screenshots or a wider view of Tokyo. The core game's own keys
+  // (arrows, WASD, Space) are untouched.
+  var overlayVisible = true;
+  var overlayNodes = [compass, minimap, checklist, meter, trend];
+  function setOverlayVisible(visible) {
+    overlayVisible = visible;
+    overlayNodes.forEach(function (node) {
+      node.style.visibility = visible ? "visible" : "hidden";
+    });
+    if (visible) fit();
+  }
+  window.addEventListener("keydown", function (event) {
+    if (event.code === "KeyH" && !event.repeat) {
+      setOverlayVisible(!overlayVisible);
+    }
+  });
   requestAnimationFrame(tick);
 })();
