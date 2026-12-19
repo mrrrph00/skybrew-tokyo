@@ -40,6 +40,10 @@ Three.js r128 is vendored beside it in `game/three.min.js`.
 - Keyboard: arrow keys or WASD. Space switches the camera.
 - Buttons for TIME, SEASON, WX (weather), QUALITY (Low, Med, High)
   and VIEW.
+- Instruments overlay (`game/skybrew-plus.js`): compass tape, district
+  minimap with the delivery route, bean checklist, altitude trend and
+  wind readout, FPS meter with gentle auto-quality, and a persistent
+  flight log (flights, beans, best delivery time).
 
 ## Screenshots
 

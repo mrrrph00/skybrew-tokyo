@@ -305,4 +305,4 @@ function loop(t){requestAnimationFrame(loop);const dt=Math.min((t-tm)/1000||0,.0
  const sx=Math.round(pos.x/12)*12,sz=Math.round(pos.z/12)*12;sun.target.position.set(sx,0,sz);sun.position.set(sx+LD.x*700,LD.y*700,sz+LD.z*700);
  if(run&&autoT)tod=(tod+dt/200)%1;const et=t/300|0;applyEnv(dt,et!=envT,run);envT=et;precip(dt,ts_);stars.position.copy(C.position);R.render(S,C)}
 hud();loop(0);
-</script></body></html>
+</script><script src="skybrew-plus.js"></script></body></html>
