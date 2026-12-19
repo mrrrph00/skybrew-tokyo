@@ -44,6 +44,9 @@ Three.js r128 is vendored beside it in `game/three.min.js`.
   minimap with the delivery route, bean checklist, altitude trend and
   wind readout, FPS meter with gentle auto-quality, and a persistent
   flight log (flights, beans, best delivery time).
+- Press H to hide or show the instruments overlay for a clean view.
+  On small screens the overlay shrinks and the checklist hides, so
+  the plane and the next golden ring stay visible while steering.
 
 ## Screenshots
 
